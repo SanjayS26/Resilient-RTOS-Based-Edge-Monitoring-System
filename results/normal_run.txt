@@ -1,0 +1,35 @@
+edge_monitor starting scenario=NORMAL seed=12345 period_ms=500 processing_delay_ms=0 logging_delay_ms=0 duration_ms=10000 log_file=results/edge_monitor.log freeze_task=NONE freeze_after_ms=5000
+[00000001 ms] [SENSOR] [INFO] sequence=1 temp=45.3C vibration=2.0mm/s voltage=230.3V
+[00000002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=1 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:0,W:0 max_start_delay_ms=S:0,P:0,L:0,W:0
+[00000101 ms] [PROCESSING] [INFO] motor_state=NORMAL
+[00000501 ms] [SENSOR] [INFO] sequence=2 temp=45.5C vibration=2.1mm/s voltage=230.3V
+[00001001 ms] [SENSOR] [INFO] sequence=3 temp=45.6C vibration=2.1mm/s voltage=230.7V
+[00001002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:0,W:0
+[00001501 ms] [SENSOR] [INFO] sequence=4 temp=45.8C vibration=2.1mm/s voltage=230.4V
+[00002001 ms] [SENSOR] [INFO] sequence=5 temp=45.8C vibration=2.1mm/s voltage=230.8V
+[00002002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:0,W:0
+[00002501 ms] [SENSOR] [INFO] sequence=6 temp=45.8C vibration=2.1mm/s voltage=230.7V
+[00003001 ms] [SENSOR] [INFO] sequence=7 temp=45.6C vibration=2.2mm/s voltage=230.3V
+[00003002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:0,W:0
+[00003501 ms] [SENSOR] [INFO] sequence=8 temp=45.5C vibration=2.2mm/s voltage=230.3V
+[00004001 ms] [SENSOR] [INFO] sequence=9 temp=45.8C vibration=2.2mm/s voltage=230.4V
+[00004002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:0,W:0
+[00004501 ms] [SENSOR] [INFO] sequence=10 temp=45.7C vibration=2.2mm/s voltage=230.3V
+[00005001 ms] [SENSOR] [INFO] sequence=11 temp=45.7C vibration=2.2mm/s voltage=229.9V
+[00005002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+[00005501 ms] [SENSOR] [INFO] sequence=12 temp=45.5C vibration=2.3mm/s voltage=229.9V
+[00006001 ms] [SENSOR] [INFO] sequence=13 temp=45.3C vibration=2.3mm/s voltage=230.2V
+[00006002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+[00006501 ms] [SENSOR] [INFO] sequence=14 temp=45.6C vibration=2.2mm/s voltage=230.5V
+[00007001 ms] [SENSOR] [INFO] sequence=15 temp=45.5C vibration=2.2mm/s voltage=230.3V
+[00007002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+[00007501 ms] [SENSOR] [INFO] sequence=16 temp=45.7C vibration=2.2mm/s voltage=229.9V
+[00008001 ms] [SENSOR] [INFO] sequence=17 temp=45.7C vibration=2.2mm/s voltage=229.8V
+[00008002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+[00008501 ms] [SENSOR] [INFO] sequence=18 temp=45.8C vibration=2.2mm/s voltage=229.8V
+[00009001 ms] [SENSOR] [INFO] sequence=19 temp=45.8C vibration=2.2mm/s voltage=229.4V
+[00009002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+[00009501 ms] [SENSOR] [INFO] sequence=20 temp=45.8C vibration=2.3mm/s voltage=229.3V
+[00010001 ms] [SENSOR] [INFO] sequence=21 temp=45.8C vibration=2.3mm/s voltage=229.2V
+[00010002 ms] [METRICS] [INFO] mode=NORMAL load=NORMAL sensor_queue=1/8 max=1 dropped=0 event_queue=1/32 max=2 dropped=0 suppressed=0 critical_lost=0 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0
+FINAL_SUMMARY runtime_ms=10502 mode=NORMAL load=NORMAL executions=S:21,P:101,L:100,W:41 deadline_misses=S:0,P:0,L:0,W:0 max_exec_ms=S:0,P:0,L:2,W:0 max_start_delay_ms=S:0,P:0,L:1,W:0 sensor_queue_max=1 sensor_send_failures=0 sensor_readings_dropped=0 event_queue_max=2 event_send_failures=0 events_dropped=0 suppressed=0 critical_events_lost=0 safe_mode_entered=false safe_mode_reason="none"
